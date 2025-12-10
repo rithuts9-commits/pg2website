@@ -1,0 +1,19 @@
+*{box-sizing:border-box;font-family:Segoe UI,Roboto,Arial, sans-serif}
+body{background:#f6fbff;margin:0;padding:20px}
+.container{max-width:800px;margin:0 auto;background:#fff;padding:24px;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,0.08)}
+h1{margin-top:0}
+.form-row{margin-bottom:12px;display:flex;flex-direction:column}
+.form-row label{font-weight:600;margin-bottom:6px}
+.form-row input[type="text"],.form-row input[type="email"],.form-row input[type="tel"],.form-row input[type="date"],.form-row textarea,.form-row select{padding:8px;border:1px solid #ccdbea;border-radius:4px}
+.form-actions{margin-top:16px}
+button{background:#0078d7;color:#fff;border:none;padding:10px 14px;border-radius:6px;cursor:pointer}
+button[type="reset"]{background:#6c757d;margin-left:8px}
+.result{margin-top:20px;padding:16px;background:linear-gradient(180deg,#fff,#f7fbff);border:1px solid #e6f0fb;border-radius:6px}
+.result .title{font-size:18px;font-weight:700;margin-bottom:8px}
+.result dl{display:grid;grid-template-columns:180px 1fr;gap:6px 12px}
+.result dt{font-weight:600;color:#333}
+.result dd{margin:0;color:#111}
+.hidden{display:none}
+.error{color:#a00}
+small{color:#666}
+@media (max-width:480px){.result dl{grid-template-columns:1fr}}
